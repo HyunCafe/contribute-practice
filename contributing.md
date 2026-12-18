@@ -235,6 +235,10 @@ The original names, profile links, and personal goals have been retained and reo
 
 ## T
 
+- **Tanmay** ([`@tan-9999`](https://github.com/tan-9999))
+  > <br>
+  > "My goal for next year (2027): To deploy/publish more Apps and services and start earning from them"
+
 - **TomeSprout** ([`@TomeSprout`](https://github.com/TomeSprout))
   > <br>
   > "Let's fulfill this full-time Full Stack role, full stop. Also need to get these Go apps launched and contribute to projects outside of my comfort zone. 🌱 -- Cool stuff @HyunCafe"
